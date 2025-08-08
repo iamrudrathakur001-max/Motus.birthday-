@@ -1,0 +1,39 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #ffd1dc, #2c2c2c);
+  color: white;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.greeting {
+  background: #ff99bb;
+  padding: 20px;
+  font-size: 1.5em;
+}
+section {
+  padding: 30px 15px;
+}
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+.photo-grid img {
+  width: 100%;
+  border-radius: 10px;
+}
+button {
+  padding: 10px 20px;
+  font-size: 1.2em;
+  background-color: #ff69b4;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+#cake-area {
+  margin-top: 20px;
+  font-size: 2em;
+}
